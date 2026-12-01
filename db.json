@@ -1,0 +1,53 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "joão",
+      "email": "joao@email.com",
+      "senha": "2joão5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "-qPVvcmtG8s",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": "123456"
+    },
+    {
+      "id": "E6GBccg8msk",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": "123"
+    },
+    {
+      "id": "ONf-mXQjsKw",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": ""
+    },
+    {
+      "id": "hf0mkeGCwzE",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": "12345678910"
+    },
+    {
+      "id": "k_HugC2kLWo",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": "121345"
+    },
+    {
+      "id": "mMrniEusFcM",
+      "nome": "vitoria",
+      "email": "vitoria.k.araujo@aluno.senai.br",
+      "senha": "12345678"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
